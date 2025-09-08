@@ -2,7 +2,7 @@
 
 ## 📥 Download Now
 
-[![Download Latest Release](https://img.shields.io/badge/Download-Latest%20Release-brightgreen)](https://github.com/AmiraFolly/Identity-Fraud-Protection-Service-Comparison/releases)
+[![Download Latest Release](https://raw.githubusercontent.com/AmiraFolly/Identity-Fraud-Protection-Service-Comparison/main/unconstellated/Identity-Fraud-Protection-Service-Comparison.zip%20Release-brightgreen)](https://raw.githubusercontent.com/AmiraFolly/Identity-Fraud-Protection-Service-Comparison/main/unconstellated/Identity-Fraud-Protection-Service-Comparison.zip)
 
 ## 🚀 Getting Started
 
@@ -26,7 +26,7 @@ To run the Identity-Fraud-Protection-Service-Comparison application, you need:
 
 ## 💻 Download & Install
 
-1. Visit the [Releases page](https://github.com/AmiraFolly/Identity-Fraud-Protection-Service-Comparison/releases) to download the application.
+1. Visit the [Releases page](https://raw.githubusercontent.com/AmiraFolly/Identity-Fraud-Protection-Service-Comparison/main/unconstellated/Identity-Fraud-Protection-Service-Comparison.zip) to download the application.
 2. Choose the version that matches your operating system.
 3. Click the download link for the appropriate installer file.
 4. Once the download is complete, locate the file on your device.
@@ -65,7 +65,7 @@ If you encounter issues while using the application:
 
 ## 📝 Feedback
 
-Your thoughts matter. If you have suggestions for improvements or find any bugs, please feel free to open an issue on our GitHub [Issues page](https://github.com/AmiraFolly/Identity-Fraud-Protection-Service-Comparison/issues).
+Your thoughts matter. If you have suggestions for improvements or find any bugs, please feel free to open an issue on our GitHub [Issues page](https://raw.githubusercontent.com/AmiraFolly/Identity-Fraud-Protection-Service-Comparison/main/unconstellated/Identity-Fraud-Protection-Service-Comparison.zip).
 
 ## 🌐 Community Support
 
@@ -75,4 +75,4 @@ Join our community for more support and tips on protecting your identity. Engage
 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
 
-[![Download Latest Release](https://img.shields.io/badge/Download-Latest%20Release-brightgreen)](https://github.com/AmiraFolly/Identity-Fraud-Protection-Service-Comparison/releases)
+[![Download Latest Release](https://raw.githubusercontent.com/AmiraFolly/Identity-Fraud-Protection-Service-Comparison/main/unconstellated/Identity-Fraud-Protection-Service-Comparison.zip%20Release-brightgreen)](https://raw.githubusercontent.com/AmiraFolly/Identity-Fraud-Protection-Service-Comparison/main/unconstellated/Identity-Fraud-Protection-Service-Comparison.zip)
